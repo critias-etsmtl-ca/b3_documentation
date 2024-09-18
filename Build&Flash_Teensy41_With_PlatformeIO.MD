@@ -24,7 +24,7 @@ This documentation provides a step-by-step guide to transferring an Arduino proj
 > **Optional**: For better file organization, you can:
 - Put your main.cpp and any other (`.cpp`) file in  `src` 
 - Put (`.h`) files at (`Include`) folder.
-- If you have files that function as libraries, you can move them to the `lib` folder in the PlatformIO project.
+- If you have developed functions in specific files that could serve as libraries, you can move those files to the `lib` folder in your PlatformIO project.
 
 ### Step 3: Handle Specific Hardware or Driver Configurations
 
