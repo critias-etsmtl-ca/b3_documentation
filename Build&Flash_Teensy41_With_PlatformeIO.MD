@@ -14,4 +14,4 @@ Note: The project will generally be create by default in Documents\PlatformIO\Pr
 
 In the Folder src of your project at platformIO, delete all files (Mostlly there is only the main file), an paste all your files that contains your code (.h, .cpp)
 
-Note: if you want to have a more sofesticated 
+Note: if you want to have a more sofesticated organisation of your folders and files, you can put your .h files in a sub folder in src folder called 
