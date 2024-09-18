@@ -22,8 +22,8 @@ This documentation provides a step-by-step guide to transferring an Arduino proj
 3. Copy and paste all your project files (.h, .cpp) from your Arduino project into the `src` folder.
 
 > **Optional**: For better file organization, you can:
-- Create a subfolder within `src` for your header files (`.h`).
-- Create another subfolder for your source files (`.cpp`).
+- Put your main.cpp and any other (`.cpp`) file in  `src` 
+- Put (`.h`) files at (`Include`) folder.
 - If you have files that function as libraries, you can move them to the `lib` folder in the PlatformIO project.
 
 ### Step 3: Handle Specific Hardware or Driver Configurations
